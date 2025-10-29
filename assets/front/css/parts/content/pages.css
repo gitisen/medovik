@@ -1,0 +1,151 @@
+/* ---faq  START */
+.faq-container .simple-collaps{
+    border: 1px solid #ADADAD;
+    border-radius: 12px;
+    padding: 20px 32px;
+}
+.faq-container .simple-collaps span {
+    font-size: 16px;
+}
+.faq-container .simple-collaps span.active{
+    border-bottom: 1px solid #F4CD88;
+}
+.faq-container .simple-collaps .panel{
+    padding: 0 15px;
+}
+.faq-container .simple-collaps + .simple-collaps, .faq-container .simple-collaps:first-child {
+    margin-bottom: 32px;
+}
+/* ---faq  END */
+
+/* --- Static page generic styles ---START--- */
+img.gen-img{
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0px 1px 12px rgb(0 0 0 / 23%);
+    border-radius: .5em;
+}
+.static-page{
+    margin-bottom: 129px;
+
+}
+.static-page p{
+    color: rgba(32, 38, 48, 1);
+    font-family: var(--primary-font);
+    font-size: 16px;
+    line-height: 1.6em;
+}
+/* --- Static page generic styles ---END--- */
+
+
+
+/* about page casses ---START--- */
+
+
+body:not(.about) .static-page .cols-holder .col-50:last-child{
+    /*display: none;*/
+}
+body:not(.about) .static-page .cols-holder .col-50:first-child{
+    width: 100%;
+    box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 38px 73px 75px 38px;
+}
+.static-sub-header{
+    color:rgba(44, 9, 2, 1);
+    display: none;
+    padding: 0;
+    font-weight: 700 !important;
+    font-size: 28px;
+    line-height: 30px;
+    margin-bottom: 38px;
+}
+body:not(.about) .static-sub-header{
+    display: block;
+}
+/* about page casses ---END--- */
+
+
+/* Contact Us     ---START---*/
+.contact-holder {
+    display: flex;
+    flex-direction: row;
+    align-items:flex-start;
+    gap:48px;
+}
+.contact-col-2, .contact-col-1 {
+    box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 24px 24px 48px 24px;
+}
+
+/* --------validation-------- */
+
+
+.validation {
+    display: block;
+    height: 22px;
+    opacity: 0;
+    transition: opacity ease-in .2s;
+    font-size: 12px;
+    color: red;
+}
+
+/* for input START */
+.contact-holder .contactform input:focus span{
+opacity: 0 !important;
+}
+.contact-holder .contactform input:focus:invalid:not(:placeholder-shown) + span,
+.contact-holder .contactform input:invalid:not(:placeholder-shown) + span,
+.contact-holder .contactform input:invalid:focus:placeholder-shown + span{
+    transition: opacity ease-in .2s;
+    opacity: 1;
+}
+.contact-holder .contactform input:focus:invalid:not(:placeholder-shown), 
+.contact-holder .contactform input:invalid:not(:placeholder-shown),
+.contact-holder .contactform input:invalid:focus:placeholder-shown {
+    border-color: red;
+}
+/* The entire area of the popup including area outside the bubble shape
+::-webkit-validation-bubble{
+   display: none;
+}
+/* Portion above the bubble behind top arrow */
+ ::-webkit-validation-bubble-arrow-clipper{
+   display: none;
+
+ }
+/* The arrow at the top of the bubble */
+ ::-webkit-validation-bubble-arrow{
+   display: none;
+
+ }
+/* The area containing the validation message */
+ ::-webkit-validation-bubble-message{
+   display: none;
+
+ } */
+
+/* for input END */
+
+.contact-holder .contactform textarea:focus:placeholder-shown{
+    border-color: greenyellow;
+}
+/* for textarea START */
+.contact-holder .contactform textarea:focus span{
+    opacity: 0 ;
+    }
+    .contact-holder .contactform textarea:focus:invalid:not(:placeholder-shown) + span,
+    .contact-holder .contactform textarea:invalid:not(:placeholder-shown) + span,
+    .contact-holder .contactform textarea:invalid:focus:placeholder-shown + span{
+        transition: opacity ease-in .2s;
+        opacity: 1 ;
+    }
+    .contact-holder .contactform textarea:focus:invalid:not(:placeholder-shown), 
+    .contact-holder .contactform textarea:invalid:not(:placeholder-shown),
+    .contact-holder .contactform textarea:invalid:focus:placeholder-shown {
+        border-color: red;
+    }
+    /* for textarea END */
+
+/* Contact Us     ---END---*/

@@ -1,0 +1,50 @@
+/*.modal-content {*/
+/*    background-color: red !important;*/
+/*}*/
+.modal-med .modal-header {
+    justify-content: flex-end;
+    padding: 12px;
+    border:none;
+    margin:0;
+}
+.modal-med .modal-content {
+    border-radius: 8px;
+    border:none;
+    /*padding: 0 !important;*/
+}
+.modal-med .modal-header .btn {
+    padding: 0;
+    line-height: 1;
+    font-size: 0 !important;
+}
+.modal-med .modal-header .btn:hover {
+    background-color: #ff9332;
+}
+.modal-med .modal-body h4{
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 32px;
+    color: rgba(44, 9, 2, 1);
+}
+.modal-med .modal-footer {
+    border: none;
+}
+.modal-med .modal-dialog {
+    max-width: 845px;
+}
+.modal-med .modal-content {
+    padding: 0 0 52px 0 !important;
+}
+
+@media only screen and (max-width: 390px) {
+    .modal-med.modal.show div.modal-dialog {
+        max-width: 358px !important;
+        margin: 0;
+        left: 16px !important;
+        right: 16px !important;
+        width: auto !important;
+        transform: none !important;
+        top: 0 !important;
+    }
+}
+

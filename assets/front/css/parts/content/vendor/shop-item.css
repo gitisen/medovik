@@ -1,0 +1,111 @@
+
+/* --- shop styles START*/
+.shop-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap:24px;
+    flex-wrap: wrap;
+}
+.shop-wrapper .rating-wrap {
+    margin-top:11px;
+    gap: 9px;
+}
+.ctm-vendors .rating-wrap {
+    margin-top: 0;
+    gap: 9px;
+}
+.shop-container {
+    border: 1px solid #FFDFAF;
+    border-radius: 9px;
+    overflow: hidden;
+    max-width: 328px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 16px 0 2px;
+    background-color: white;
+    flex: 1 0 21%;
+}
+
+.as-shop-header-bg {
+    height: 104px;
+    background-color: #FFEFD7;
+    width: 100%;
+    margin-top: -16px;
+    padding-top: 15px;
+    margin-bottom: -67px;
+}
+
+.shop-container .star-rating {
+    align-self: flex-start;
+}
+
+.shop-container .rating-wrap .rate-text {
+    color: #333333;
+    font-weight: 400;
+}
+
+.shop-container .shop-img {
+    background-color: white;
+    max-width: 136px;
+    min-height: 136px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.shop-container .shop-img img {
+    object-fit: cover;
+    width: 100%;
+    height: 136px;
+    min-width: 136px;
+    border-radius: 50%;
+    border: 1px solid #FF9332;
+}
+
+.shop-container .shop-name {
+    margin-top: 2px;
+    font-weight: 700;
+    color: #2C0902;
+    padding: 0px 17px;
+    /* margin: 8px auto 0; */
+    line-height: 21px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+/* --- shop styles END*/
+.vendor-3col .shop-container{
+    flex: 1 0 30%;
+    max-width: 448px;
+    max-height: 216px;
+}
+
+@media(max-width: 1024px) and (min-width: 768px) {
+    .shop-wrapper {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        display: grid;
+    }
+    .shop-wrapper a {
+        max-width: 100%;
+    }
+}
+@media(max-width: 768px) {
+    .shop-wrapper {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+    .shop-wrapper a {
+        max-width: 100% !important;
+    }
+}
+@media(max-width: 425px) {
+    .shop-wrapper {
+        grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+    }
+    .shop-wrapper a {
+        max-width: 100% !important;
+    }
+}

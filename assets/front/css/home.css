@@ -1,0 +1,24 @@
+.banner-slide-item {
+    margin-top: 122px;
+    /* padding-top: 16px; */ /* 24.03.2025 */
+    padding: 10px 0;
+}
+.banner-slide-item .container .banner-wrapper-item .banner-content .home-title{
+    /*margin-top: 68px !important;*/
+}
+.banner-slide-item .container .banner-wrapper-item .banner-content p {
+    /*color: #333333 !important;*/
+}
+@media(max-width: 768px) {
+
+    .banner-slide-item .container .banner-wrapper-item .banner-content .home-title{
+        font-size: 32px;
+        line-height: 36px;
+        margin-bottom: 8px;
+        margin-top: 0 !important;
+    }
+    .banner-slide-item .container .banner-wrapper-item .banner-content p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+}

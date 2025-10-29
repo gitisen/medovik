@@ -1,0 +1,352 @@
+.product-page-search-wrapper {
+    margin-top: 38px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+}
+.product-page-search-wrapper .search-form-main .search-submit.ctm-search-btn {
+     background-color: #752914 !important;
+     padding: 0 36px 0 58px;
+     height: 48px;
+     color: white;
+     font-weight: 900;
+     font-size: 20px;
+     border-radius: 50px;
+ }
+.product-page-search-wrapper  .search-form-main .search-submit.ctm-search-btn i {
+    width: 23px;
+    height: 23px;
+}
+.product-page-search-wrapper .product-search-btn {
+    background: linear-gradient(265.89deg, #FFAF36 0%, #FF9332 100%);
+    border-radius: 24px 0px 0px 24px;
+    border: 1px solid transparent;
+    height: 51px;
+}
+.product-page-search-wrapper .navbar-nav .nav-item .nav-link {
+    font-size: 16px !important;
+    font-family: var(--primary-font);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-weight: 600 !important;
+    color: white !important;
+    text-transform: none !important;
+    padding: 0 15px 0 0 !important;
+}
+.product-page-search-wrapper .navbar-nav .nav-item .nav-link:after {
+    display: none;
+}
+
+.product-page-search-wrapper .navbar-nav .nav-item .nav-link i {
+    margin-right: 12px;
+}
+.product-page-search-wrapper .search-form-main .search-field {
+    border-radius: 24px;
+    margin-left: -21px;
+    padding-left: 25px;
+    position: relative;
+    z-index: 11;
+    padding-right: 44px;
+    height: 51px !important;
+    border:1px solid rgba(224, 224, 224, 1);
+}
+.product-page-search-wrapper  .search-form-main {
+    background-color: transparent !important;
+    padding-right: 0;
+}
+.product-page-search-wrapper .search-form-main .search-submit {
+    background-color: transparent !important;
+    margin-left: -60px;
+    position: relative;
+    z-index: 11;
+}
+.product-page-search-wrapper .search-form-main .search-submit i {
+    color: black !important;
+}
+.product-page-search-wrapper .search-form-main .search-submit i:before {
+    font-size: 24px;
+}
+.product-page-search-wrapper .product-search-btn .dropdown-menu {
+    background-color: transparent !important;
+    border: none !important;
+    width: 272px !important;
+}
+.product-page-search-wrapper .product-search-btn .dropdown-menu li {
+    margin: 0 !important;
+    font-family: var(--secondary-font);
+    font-size: 16px;
+    font-weight: 400;
+    padding: 6px 24px !important;
+}
+.product-page-search-wrapper .product-search-btn .dropdown-menu li .ico-arrow-right {
+    width: 10px;
+    height: 10px;
+    -webkit-mask-size: auto 100%;
+}
+.product-page-search-wrapper .product-search-btn .dropdown-menu li:first-child {
+    padding-top: 15px !important;
+}
+.product-page-search-wrapper .product-search-btn .dropdown-menu li:last-child {
+    padding-bottom: 15px !important;
+}
+.product-page-search-wrapper  .product-search-btn .dropdown-menu .dropdown-item {
+    background-color: white !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.product-page-search-wrapper .product-search-btn .dropdown-menu .dropdown-item:hover {
+    background-color: #FDF7EC !important;
+}
+.product-page-search-wrapper .product-search-btn .dropdown-menu .dropdown-item.active,
+.product-page-search-wrapper .product-search-btn .dropdown-menu .dropdown-item:active,
+.product-page-search-wrapper .product-search-btn .dropdown-menu .dropdown-item:hover {
+    /*background-color: #FDF7EC !important;*/
+    cursor: pointer;
+}
+.product-page-search-wrapper .product-search-btn .dropdown-menu .dropdown-item > .has-child {
+    background-color: black;
+    display: inline-block;
+    width: 3px;
+    height: 3px;
+}
+.product-page-search-wrapper .product-search-btn .dropdown-menu .dropdown-item > a {
+    display: inline-block;
+    width: 100%;
+    color: #707070;
+    white-space: normal;
+}
+.product-page-search-wrapper .submenu .dropdown-menu {
+    width: max-content !important;
+}
+.product-search-wrapper .submenu .dropdown-menu {
+    width: max-content !important;
+}
+    /* --- product search START*/
+.product-search-desktop {
+    display: block;
+}
+.product-search-wrapper {
+    /*position: absolute;*/
+    bottom: 50%;
+    /*top: 291px;*/
+    z-index: 999;
+    /*margin-top: 38px;*/
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+}
+.product-search-wrapper .search-form-main .search-submit.ctm-search-btn {
+    background-color: #752914 !important;
+    padding: 0 36px 0 58px;
+    height: 48px;
+    color: white;
+    font-weight: 900;
+    font-size: 20px;
+    border-radius: 50px;
+}
+.product-search-wrapper .search-form-main .search-submit.ctm-search-btn i {
+    width: 23px;
+    height: 23px;
+}
+.product-search-one .product-search-btn .nav-link:before {
+    margin-right: 12px;
+}
+.product-search-wrapper .product-search-btn {
+    background: linear-gradient(265.89deg, #FFAF36 0%, #FF9332 100%);
+    border-radius: 24px 0px 0px 24px;
+    border: 1px solid transparent;
+    height: 48px;
+    padding-right: 7px;
+}
+
+
+.classic-header .navbar-expand-lg .navbar-nav > li.nav-item,
+.full-header.fixed-top .navbar-expand-lg .navbar-nav > li.nav-item,
+.navbar-expand-lg .navbar-nav > li.nav-item {
+    line-height: 48px;
+}
+.product-search-btn .navbar-nav .nav-item {
+    padding: 0 20px 0 15px;
+}
+
+.product-search-wrapper .navbar-nav .nav-item .nav-link {
+    font-size: 16px !important;
+    font-family: var(--primary-font);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-weight: 600 !important;
+    color: white !important;
+    text-transform: none !important;
+    padding: 0 15px 0 0 !important;
+}
+.product-search-wrapper .navbar-nav .nav-item .nav-link:after {
+    display: none;
+}
+
+.product-search-wrapper .navbar-nav .nav-item .nav-link i {
+    margin-right: 12px;
+}
+
+.product-search-wrapper .search-form-main .search-field {
+    border-radius: 24px;
+    margin-left: -42px;
+    padding-left: 25px;
+    position: relative;
+    padding-right: 44px;
+    height: 48px !important;
+    border:1px solid rgba(224, 224, 224, 1);
+}
+.product-search-wrapper .search-form-main.candy-search-form .search-field {
+    margin-left: 0;
+}
+.product-search-wrapper .search-form-main {
+    background-color: transparent !important;
+    padding-right: 0;
+}
+
+.product-search-wrapper .search-form-main .search-submit {
+    background-color: transparent !important;
+    margin-left: -60px;
+    position: relative;
+}
+
+.product-search-wrapper .search-form-main .search-submit i {
+    color: black !important;
+}
+
+.product-search-wrapper .search-form-main .search-submit i:before {
+    font-size: 24px;
+}
+
+.product-search-full-width {
+    position: initial;
+    margin-top: 38px;
+}
+
+.product-search-full-width .search-form-main .search-field {
+    border: 1px solid rgba(224, 224, 224, 1);
+}
+
+.product-search-full-width .form-inline {
+    padding: 0;
+}
+
+.product-search-full-width button.search-submit-label-text.search-submit {
+    background-color: rgba(117, 41, 20, 1) !important;
+    border-radius: 24px;
+    height: 48px;
+    width: 211px;
+    z-index: 999998;
+    color: white;
+    font-weight: 900;
+    font-size: 20px;
+    line-height: 24px !important;
+}
+
+.product-search-full-width button.search-submit-label-text.search-submit i:before {
+    color: white;
+}
+
+/* --- product search END*/
+
+
+/* --- product search Dropdown overrides START*/
+.product-search-wrapper .product-search-btn .dropdown-menu {
+    background-color: white !important;
+    border: none !important;
+    width: 272px !important;
+    position: absolute;
+    left: 0;
+}
+
+.product-search-wrapper .product-search-btn .dropdown-menu li {
+    margin: 0 !important;
+    font-family: var(--secondary-font);
+    font-size: 16px;
+    font-weight: 400;
+    padding: 6px 24px !important;
+}
+
+.product-search-wrapper .product-search-btn .dropdown-menu li .ico-arrow-right {
+    width: 10px;
+    height: 10px;
+    /* background-size: 100%; */
+    -webkit-mask-size: auto 100%;
+}
+
+.product-search-wrapper .product-search-btn .dropdown-menu li:first-child {
+    padding-top: 15px !important;
+}
+
+ul.submenu.dropdown-menu {
+    right: auto !important;
+}
+
+.product-search-wrapper .product-search-btn .dropdown-menu li:last-child {
+    padding-bottom: 15px !important;
+}
+
+.product-search-wrapper .product-search-btn .dropdown-menu .dropdown-item {
+    background-color: white !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.product-search-wrapper .product-search-btn .dropdown-menu .dropdown-item:hover {
+    background-color: #FDF7EC !important;
+}
+.product-search-wrapper .product-search-btn .dropdown-menu .dropdown-item.active,
+.product-search-wrapper .product-search-btn .dropdown-menu .dropdown-item:active,
+.product-search-wrapper .product-search-btn .dropdown-menu .dropdown-item:hover {
+    /*background-color: #FDF7EC !important;*/
+    cursor: pointer;
+}
+
+.product-search-wrapper .product-search-btn .dropdown-menu .dropdown-item > .has-child {
+    background-color: black;
+    display: inline-block;
+    width: 3px;
+    height: 3px;
+}
+
+.product-search-wrapper .product-search-btn .dropdown-menu .dropdown-item > a {
+    display: inline-block;
+    width: 80%;
+    color: #707070;
+    white-space: normal;
+}
+.product-search-wrapper .product-search-btn .dropdown-menu .dropdown-item > a:hover {
+    color: #2C0902 !important;
+}
+.navbar .navbar-nav li > ul.dropdown-menu li.active > a{
+    color: #707070!important;
+}
+.navbar .navbar-nav li > ul.dropdown-menu li.active > a:hover {
+    color: #2C0902 !important;
+}
+@media(max-width: 1024px) {
+    .tooltip {
+        display: none;
+    }
+}
+@media(max-width: 842px) {
+    .product-search-wrapper .search-form-main .search-field {
+        margin-left: -27px;
+    }
+}
+@media(max-width: 768px) {
+    .product-search-wrapper .search-form-main .search-field {
+        height: 48px !important;
+    }
+    .product-search-wrapper .product-search-btn {
+        height: 48px ;
+    }
+}
+/* --- product search Dropdown overrides END*/

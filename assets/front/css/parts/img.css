@@ -1,0 +1,203 @@
+:root {
+
+
+    /* ---   img var START*/
+    --ico-phone: url("../../../images/img/phone.svg");
+    --ico-map-pin: url("../../../images/img/map-pin.svg");
+    --ico-shoping-cart: url("../../../images/img/shopping-cart.svg");
+    --ico-avatar: url("../../../images/img/avatar.svg");
+    --ico-arrow-right: url("../../../images/img/arrow-right.svg");
+    --bold-arrow-right: url("../../../images/img/bold-arrow-right.svg");
+    --ico-burger: url("../../../images/img/burger.svg");
+    --ico-closer: url("../../../images/img/closer.svg");
+    --ico-bold-close: url("../../../images/img/bold-close.svg");
+    --ico-mobile-burger: url("../../../images/img/mobile-burger.svg");
+    --ico-email: url("../../../images/img/email.svg");
+    --powered-by-apricot: url("../../../images/img/apricot-space.svg");
+    --medovik-footer-logo: url("../../../images/img/medovik.svg");
+    --gold-star: url("../../../images/img/gold-star.svg");
+    --gray-star: url("../../../images/img/gray-star.svg");
+    --search-ico: url("../../../images/img/search.svg");
+    /* ---   img var END*/
+
+}
+
+
+
+.mobile-nav-header .close-navbar i.ico-close-mask, .modal-header .btn, i.ico-close-mask {
+    mask-image: var(--ico-closer) !important;
+    -webkit-mask-image: var(--ico-closer) !important;
+    background: rgba(117, 41, 20, 1);
+    mask-size: 100%;
+    -webkit-mask-size: 100%;
+    width: 24px;
+    height: 24px;
+}
+i.gold-star.ico {
+    /* mask-image: var(--ico-bold-close) !important; */
+    background-image: var(--gold-star) !important;
+    /* background: rgba(44, 9, 2, 1); */
+    mask-size: 100%;
+    -webkit-mask-size: 100%;
+    width: 15px;
+    height: 15px;
+}
+i.gray-star.ico {
+    mask-image: var(--ico-bold-close) !important;
+    background-image: var(--gray-star) !important;
+    /* background: rgba(44, 9, 2, 1); */
+    mask-size: 100%;
+    -webkit-mask-size: 100%;
+    width: 15px;
+    height: 15px;
+}
+i.bold-close.ico {
+    mask-image: var(--ico-bold-close) !important;
+    -webkit-mask-image: var(--ico-bold-close) !important;
+    background: rgba(44, 9, 2, 1);
+    mask-size: 100%;
+    -webkit-mask-size: 100%;
+    width: 10px;
+    height: 10px;
+}
+@media only screen and (max-width: 1080px){
+    /*should match with header/main-nav-mobile.css*/
+
+    .ico-burger-mask, .mobile-nav-link:before, .product-search-one .product-search-btn .nav-link:before {
+        /*background-image: var(--ico-burger);*/
+        mask-image: var(--ico-mobile-burger) !important;
+        -webkit-mask-image: var(--ico-mobile-burger) !important;
+        /*background-color: white;*/
+        mask-repeat: no-repeat;
+        -webkit-mask-repeat: no-repeat;
+        mask-size: 100%;
+        -webkit-mask-size: 100%;
+        background: linear-gradient(265.89deg, #FFAF36 0%, #FF9332 100%);
+        width: 22px;
+    }
+}
+
+
+/* --- img START*/
+.ico {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-repeat: no-repeat;
+}
+
+.ico-phone {
+    mask-image: var(--ico-phone);
+    -webkit-mask-image: var(--ico-phone);
+    background-color: white;
+    mask-size: 100%;
+    -webkit-mask-size: 100%;
+}
+
+.ico-map-pin {
+    background-image: var(--ico-map-pin);
+    background-size: 84%;
+    height: 22px;
+    background-position: right;
+}
+
+.ico-burger {
+    background-image: var(--ico-burger);
+}
+
+.ico-mobile-burger {
+    background-image: var(--ico-mobile-burger);
+}
+
+.ico-burger-mask,
+.mobile-nav-link:before,
+.product-search-one .product-search-btn .nav-link:before {
+    /*background-image: var(--ico-burger);*/
+    mask-image: var(--ico-burger);
+    -webkit-mask-image: var(--ico-burger);
+    background : linear-gradient(265.89deg, #FFAF36 0%, #FF9332 100%);
+
+    mask-repeat: no-repeat;
+    -webkit-mask-repeat: no-repeat;
+    mask-size: 100%;
+    -webkit-mask-size: 100%;
+    width: 23px;
+}
+
+.mobile-nav-link:before, .product-search-one .product-search-btn .nav-link:before {
+    content: "";
+    display: inline-block;
+    width: 24px;
+    height: 20px;
+    background: white !important;
+
+}
+
+.ico-email {
+    background-image: var(--ico-email);
+}
+
+.ico-arrow-right {
+    mask-image: var(--ico-arrow-right);
+    -webkit-mask-image: var(--ico-arrow-right);
+    background-color: rgba(19, 15, 38, 1);
+    mask-repeat: no-repeat;
+    -webkit-mask-repeat: no-repeat;
+    mask-size: 100%;
+    height: 17px !important;
+    /*-webkit-mask-size: 100%;*/
+}
+.ico-bold-arrow-right {
+    mask-image: var(--bold-arrow-right);
+    -webkit-mask-image: var(--bold-arrow-right);
+    background-color: rgba(19, 15, 38, 1);
+    mask-repeat: no-repeat;
+    -webkit-mask-repeat: no-repeat;
+    mask-size: 100%;
+    height: 17px !important;
+    /*-webkit-mask-size: 100%;*/
+}
+
+.apricot-space {
+    background-image: var(--powered-by-apricot);
+    width: 124px;
+    height: 11px;
+    display: inline-block;
+    margin-left: 9px;
+}
+
+.shoping-cart {
+    background-image: var(--ico-shoping-cart);
+    display: inline-block;
+    height: 24px;
+    width: 24px;
+}
+
+.pagination-style-one .page-item:first-child .page-link:before, .pagination-style-one .page-item:last-child .page-link:before{
+    mask-image: var(--ico-arrow-right);
+    -webkit-mask-image: var(--ico-arrow-right);
+    background-color: rgba(255, 175, 54, 1);
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+
+    mask-image: var(--bold-arrow-right) !important;
+    -webkit-mask-image: var(--bold-arrow-right) !important;
+    background-color: rgba(44, 9, 2, 1);
+
+    /*height: 17px !important;*/
+}
+.has-ico {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+}
+.search-ico {
+    background-image: var(--search-ico);
+    width: 28px;
+    height: 28px;
+}
